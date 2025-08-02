@@ -1,0 +1,16 @@
+body {
+  font-family: sans-serif;
+    background-image: url('https://rukminim2.flixcart.com/image/850/1000/khdqnbk0/wallpaper/j/q/b/90-60-wallpaper-736-s-decorative-production-original-imafxeusxxejusxx.jpeg?q=90&crop=false');
+    background-size: cover;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

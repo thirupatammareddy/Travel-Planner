@@ -1,0 +1,150 @@
+/* Crud.css */
+
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.crud-body {
+    padding: 20px;
+}
+
+.crud-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+.crud-button {
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.crud-insert-button {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.crud-insert-button:hover {
+    background-color: #218838;
+}
+
+.crud-read-btn {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.crud-read-btn:hover {
+    background-color: #138496;
+}
+
+.crud-update-btn {
+    background-color: #ffc107;
+    color: #fff;
+}
+
+.crud-update-btn:hover {
+    background-color: #e0a800;
+}
+
+.crud-delete-btn {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.crud-delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* Table */
+.crud-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.crud-table th,
+.crud-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.crud-table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+/* Modal */
+.crud-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.crud-modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.crud-modal-content h3 {
+    margin-top: 0;
+}
+
+.crud-modal-content label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+.crud-modal-content input {
+    width: calc(100% - 20px);
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.crud-modal-content button {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.crud-modal-content button:hover {
+    background-color: #0056b3;
+}
+
+/* Actions */
+.crud-actions button {
+    margin-right: 5px;
+}

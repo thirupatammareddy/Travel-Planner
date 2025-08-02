@@ -1,0 +1,58 @@
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px; /* Reduced padding */
+  height: 50px; /* Reduced height */
+  background-color: #004c4c; /* Keeps the background consistent */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  color: pink;
+}
+  
+  nav h1 {
+    margin: 0;
+    color: white;
+  }
+  
+  nav a {
+    color:pink;
+    text-decoration: none;
+    margin: 0 15px;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+.search-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px; /* Adjust the margin as needed */
+}
+
+.search-input {
+  width: 250px; /* Adjust width */
+}
+
+.search-button {
+  margin-left: 10px; /* Space between the input and button */
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Reduce space between links */
+}
+
+.nav-links .nav-dropdown {
+  margin-left: 5px; /* Reduce spacing for dropdown */
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+  

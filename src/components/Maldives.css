@@ -1,0 +1,71 @@
+
+.maldives-blog {
+  font-family: 'Arial', sans-serif;
+  color:pink;
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 20px;
+ 
+}
+
+.maldives-blog h1 {
+  font-size: 36px;
+  color:whitesmoke;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.maldives-blog img {
+  width: 10px;
+  height: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.maldives-blog h2 {
+  font-size: 18px;
+  color:whitesmoke;
+  margin-top: 30px;
+}
+
+.maldives-blog p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.maldives-blog ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.maldives-blog ul li {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.maldives-blog ul li strong {
+  color:whitesmoke;
+}
+
+.maldives-blog .back-button {
+  background-color: #0277bd;
+  color: white;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  display: block;
+  margin: 30px auto;
+  width: 200px;
+}
+
+.maldives-blog .back-button:hover {
+  background-color: #01579b;
+}
+
+.maldives-blog .back-button:focus {
+  outline: none;
+}
